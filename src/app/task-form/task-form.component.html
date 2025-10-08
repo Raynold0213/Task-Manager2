@@ -1,0 +1,8 @@
+<div class="text-center my-1">
+  <form
+    class="input-group input-group-sm d-inline-flex" style="max-width: 500px;" (ngSubmit)="addTask()">
+    <input
+      [(ngModel)]="taskTitle" name="taskTitle" type="text" class="form-control text-center" placeholder="Enter task" required/>
+    <button type="submit" class="btn btn-outline-secondary"> Add </button>
+  </form>
+</div>
